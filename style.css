@@ -1,0 +1,89 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: "Inter", sans-serif;
+  background: #f6f5f2;
+  color: #111;
+}
+
+
+header {
+  display: flex;
+  justify-content: space-between;
+  padding: 30px 60px;
+  align-items: center;
+}
+
+.logo {
+  font-weight: 700;
+  font-size: 22px;
+}
+
+nav a {
+  margin-left: 25px;
+  text-decoration: none;
+  color: black;
+  font-weight: 400;
+}
+
+
+.hero {
+  display: flex;
+  justify-content: space-between;
+  padding: 60px;
+  min-height: 85vh;
+}
+
+.hero-text {
+  max-width: 550px;
+}
+
+.hero-text h1 {
+  font-size: 70px;
+  font-weight: 700;
+  line-height: 1.1;
+  margin-bottom: 30px;
+}
+
+.hero-text p {
+  font-size: 18px;
+  line-height: 1.7;
+  margin-bottom: 40px;
+  color: #333;
+}
+
+
+.email-form {
+  display: flex;
+  gap: 20px;
+}
+
+.email-form input {
+  padding: 15px;
+  width: 280px;
+  border: 1px solid #ddd;
+  font-size: 16px;
+}
+
+.email-form button {
+  padding: 15px 30px;
+  background: none;
+  border: 2px solid black;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+
+.hero-image img {
+  width: 480px;
+  height: 650px;
+  object-fit: cover;
+}
+
+h1, h2, h3 {
+  font-family: "Montserrat", sans-serif;
+}
